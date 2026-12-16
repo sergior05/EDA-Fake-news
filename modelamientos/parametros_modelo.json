@@ -1,0 +1,12 @@
+{
+    "modelo": "LSTM",
+    "max_palabras": 30000,
+    "longitud_maxima": 300,
+    "embedding_dim": 128,
+    "unidades_lstm": 64,
+    "dropout": 0.3,
+    "optimizador": "adam",
+    "funcion_perdida": "binary_crossentropy",
+    "umbral_clasificacion": 0.5,
+    "nota": "Valores basados en la configuración descrita para el proyecto; revisar src/tokenizacion.py y src/entrenamiento.py antes de cambiar parámetros."
+}
